@@ -1,0 +1,18 @@
+{
+  "name": "MEET",
+  "headline": "Flutter & Game Developer",
+  "about": [
+    "I build Flutter apps and work on games in Unity.",
+    "BodySync turns height and weight into a quick BMI check.",
+    "I also build web tools like CipherGuard and Hotel Hub.",
+    "I prefer dark themes. Light attracts bugs."
+  ],
+  "stack": ["Flutter", "Dart", "Unity", "Android Studio", "TypeScript", "PHP", "HTML", "VS Code"],
+  "links": {"LinkedIn": "https://www.linkedin.com/in/meet-jasoliya-vii07/"},
+  "projects": [
+    {"name":"BodySync BMI","url":"https://github.com/Meet-Jasoliya/BodySync-BMI","description":"A Flutter app that calculates body mass index from height and weight."},
+    {"name":"CipherGuard","url":"https://github.com/Meet-Jasoliya/Cipher-Guard","description":"A browser toolkit for checking links, password strength, HTTP headers and file hashes."},
+    {"name":"Hotel Hub","url":"https://github.com/Meet-Jasoliya/hotel-hub","description":"A web interface for finding hotels and booking rooms."},
+    {"name":"Neumorphism Chat","url":"https://github.com/Meet-Jasoliya/Neumorphism-Chat-App","description":"A TypeScript chat demo that uses soft shadows to give controls a raised appearance."}
+  ]
+}

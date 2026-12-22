@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="296" viewBox="0 0 1080 296">
+<style>text{font-family:ui-monospace,Consolas,monospace} @media(prefers-reduced-motion:no-preference){.row{animation:show .45s backwards}@keyframes show{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}}</style>
+<rect width="1080" height="296" fill="#09090e"/>
+<rect x="32" y="31" width="13" height="13" rx="2" fill="#ff343f"/>
+<text x="60" y="46" font-size="25" fill="#fff4f2">about</text>
+<text x="285" y="46" font-size="19" fill="#b6acb6">git log --graph</text>
+<rect x="39" y="93" width="3" height="150" rx="2" fill="#861322"/>
+<g class="row" style="animation-delay:0.00s">
+<rect x="33" y="87" width="15" height="15" rx="2" fill="#ff343f"/>
+<text x="69" y="102" font-size="20" fill="#ff6264">HEAD</text>
+<text x="178" y="102" font-size="22" fill="#fff4f2">I build Flutter apps and work on games in Unity.</text>
+</g>
+<g class="row" style="animation-delay:0.12s">
+<rect x="33" y="137" width="15" height="15" rx="2" fill="#ff343f"/>
+<text x="69" y="152" font-size="20" fill="#ff6264">HEAD~1</text>
+<text x="178" y="152" font-size="22" fill="#fff4f2">BodySync turns height and weight into a quick BMI check.</text>
+</g>
+<g class="row" style="animation-delay:0.24s">
+<rect x="33" y="187" width="15" height="15" rx="2" fill="#ff343f"/>
+<text x="69" y="202" font-size="20" fill="#ff6264">HEAD~2</text>
+<text x="178" y="202" font-size="22" fill="#fff4f2">I also build web tools like CipherGuard and Hotel Hub.</text>
+</g>
+<g class="row" style="animation-delay:0.36s">
+<rect x="33" y="237" width="15" height="15" rx="2" fill="#ff343f"/>
+<text x="69" y="252" font-size="20" fill="#ff6264">HEAD~3</text>
+<text x="178" y="252" font-size="22" fill="#fff4f2">I prefer dark themes. Light attracts bugs.</text>
+</g>
+</svg>

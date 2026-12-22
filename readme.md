@@ -1,60 +1,30 @@
-<h1 align="left">Hey 👋 I'm Meet Jasoliya</h1>
+<!-- pixel:start -->
 
-###
+![Animated pixel profile for MEET](assets/signal.gif)
 
-<p align="left">My name is Meet Jasoliya and I'm a Flutter & Game Developer, from Gujarat - India.</p>
+**Meet Jasoliya** · Flutter & Game Developer · Gujarat, India
 
-###
+![About — I build Flutter apps and work on games in Unity. BodySync turns height and weight into a quick BMI check. I also build web tools like CipherGuard and Hotel Hub. I prefer dark themes. Light attracts bugs.](assets/story.svg)
 
-<h2 align="left">About me</h2>
+![Stack — Flutter, Dart, Unity, Android Studio, TypeScript, PHP, HTML, VS Code](assets/stack.svg)
 
-###
+![GitHub contributions and language usage](assets/activity.svg)
 
-<p align="left">📚 I'm currently learning Flutter<br>🎯 Goals: Creating New World...<br>🎲 Fun fact: Do you know why developers prefer Dark Themes ? ... Because Light Attracts Bug ...</p>
+### 🟥 Featured projects
 
-###
+**[BodySync BMI](<https://github.com/Meet-Jasoliya/BodySync-BMI>)**  
+A Flutter app that calculates body mass index from height and weight.
 
-<h2 align="left">I code with</h2>
+**[CipherGuard](<https://github.com/Meet-Jasoliya/Cipher-Guard>)**  
+A browser toolkit for checking links, password strength, HTTP headers and file hashes.
 
-###
+**[Hotel Hub](<https://github.com/Meet-Jasoliya/hotel-hub>)**  
+A web interface for finding hotels and booking rooms.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="unity logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-</div>
+**[Neumorphism Chat](<https://github.com/Meet-Jasoliya/Neumorphism-Chat-App>)**  
+A TypeScript chat demo that uses soft shadows to give controls a raised appearance.
 
-###
+[LinkedIn](<https://www.linkedin.com/in/meet-jasoliya-vii07/>) · [All repositories](<https://github.com/Meet-Jasoliya?tab=repositories>)
 
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
-</div>
+<!-- pixel:end -->
 
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Meet-Jasoliya&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Meet-Jasoliya&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&rotate=0&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=cobalt"  />
-</div>
-
-###
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/meet-jasoliya-vii07?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-</div>
-
-###

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="220" viewBox="0 0 1080 220">
+<style>text{font-family:ui-monospace,Consolas,monospace} @media(prefers-reduced-motion:no-preference){.row{animation:show .45s backwards}@keyframes show{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}}</style>
+<rect width="1080" height="220" fill="#09090e"/>
+<rect x="32" y="31" width="13" height="13" rx="2" fill="#ff343f"/>
+<text x="60" y="46" font-size="25" fill="#fff4f2">stack</text>
+<text x="285" y="46" font-size="19" fill="#b6acb6">ls ~/tools</text>
+<g class="row" style="animation-delay:0.00s">
+<rect x="32" y="75" width="237" height="50" rx="2" fill="#18151c"/>
+<text x="46" y="108" font-size="22" fill="#ff343f">&gt;</text>
+<text x="74" y="108" font-size="22" fill="#fff4f2">Flutter</text>
+</g>
+<g class="row" style="animation-delay:0.12s">
+<rect x="290" y="75" width="237" height="50" rx="2" fill="#18151c"/>
+<text x="304" y="108" font-size="22" fill="#ff343f">&gt;</text>
+<text x="332" y="108" font-size="22" fill="#fff4f2">Dart</text>
+</g>
+<g class="row" style="animation-delay:0.24s">
+<rect x="548" y="75" width="237" height="50" rx="2" fill="#18151c"/>
+<text x="562" y="108" font-size="22" fill="#ff343f">&gt;</text>
+<text x="590" y="108" font-size="22" fill="#fff4f2">Unity</text>
+</g>
+<g class="row" style="animation-delay:0.36s">
+<rect x="806" y="75" width="237" height="50" rx="2" fill="#18151c"/>
+<text x="820" y="108" font-size="22" fill="#ff343f">&gt;</text>
+<text x="848" y="108" font-size="22" fill="#fff4f2">Android Studio</text>
+</g>
+<g class="row" style="animation-delay:0.48s">
+<rect x="32" y="140" width="237" height="50" rx="2" fill="#18151c"/>
+<text x="46" y="173" font-size="22" fill="#ff343f">&gt;</text>
+<text x="74" y="173" font-size="22" fill="#fff4f2">TypeScript</text>
+</g>
+<g class="row" style="animation-delay:0.60s">
+<rect x="290" y="140" width="237" height="50" rx="2" fill="#18151c"/>
+<text x="304" y="173" font-size="22" fill="#ff343f">&gt;</text>
+<text x="332" y="173" font-size="22" fill="#fff4f2">PHP</text>
+</g>
+<g class="row" style="animation-delay:0.72s">
+<rect x="548" y="140" width="237" height="50" rx="2" fill="#18151c"/>
+<text x="562" y="173" font-size="22" fill="#ff343f">&gt;</text>
+<text x="590" y="173" font-size="22" fill="#fff4f2">HTML</text>
+</g>
+<g class="row" style="animation-delay:0.84s">
+<rect x="806" y="140" width="237" height="50" rx="2" fill="#18151c"/>
+<text x="820" y="173" font-size="22" fill="#ff343f">&gt;</text>
+<text x="848" y="173" font-size="22" fill="#fff4f2">VS Code</text>
+</g>
+</svg>
